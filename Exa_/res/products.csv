@@ -1,0 +1,9 @@
+type;name;description;price;withAlcohol;liters;sides
+Drink;Cola;Refreshing soft drink;2.50;false;0.5;
+Food;Burger;Beef burger with salad and sauce;8.90;;;fries,coleslaw
+Drink;Beer;Local draft beer;3.80;true;0.5;
+Food;Pizza Margherita;Classic pizza with tomato and mozzarella;7.50;;;garlic dip
+Drink;Orange Juice;Freshly squeezed orange juice;3.20;false;0.3;
+Drink;Red Wine;Dry red wine;4.90;true;0.2;
+Food;Grilled Chicken;Grilled chicken breast with herbs;9.40;;;rice,vegetables
+Food;Pasta Carbonara;Creamy pasta with bacon and parmesan;8.20;;;green salad
